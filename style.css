@@ -25,7 +25,7 @@ header {
 }
 .header-title {
     color: #ccc8b0;
-    font-family: 'Montagna LTD';
+    font-family: 'Inter';
     font-size: 3rem;
 }
 .header-nav {
@@ -81,7 +81,7 @@ main {
 }
 .about-me-subtitle {
     font-size: 1.8rem;
-    font-family: 'Montagna LTD';
+    font-family: 'Inter';
     margin-bottom: 10px;
 }
 .about-me-text {
@@ -114,7 +114,7 @@ main {
     margin: 0px 0px 30px;
     color: #283618;
     font-size: 1.8rem;
-    font-family: 'Montagna LTD';
+    font-family: 'Inter';
     letter-spacing: 0.5px;
     position: relative;
 
@@ -206,7 +206,7 @@ main {
 .fb-subtitle {
     align-self: flex-start;
     color: #283618;
-    font-family: 'Montagna LTD';
+    font-family: 'Inter';
     position: relative;
 
     &::before {
